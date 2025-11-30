@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "189680988628",
+    "project_id": "kora-41c1f",
+    "storage_bucket": "kora-41c1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189680988628:android:ec8c7bc9b492a06443e641",
+        "android_client_info": {
+          "package_name": "com.kora.app.kora_hensa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "189680988628-e9g8noo5al1257uevhabuua5pbaj1lp6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCSTAhunQhofr2Lr_mBNYAD0YTN1Kec9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "189680988628-e9g8noo5al1257uevhabuua5pbaj1lp6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
